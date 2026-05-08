@@ -1,0 +1,6 @@
+torch==2.3.0
+torchvision==0.18.0
+numpy==1.26.4
+Pillow==10.3.0
+scikit-learn==1.4.2
+selectivesearch==0.4

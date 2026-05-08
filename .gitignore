@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Model weights / checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Data / downloads
+data/
+*.jpg
+*.jpeg
+*.png
+/tmp/
+
+# IDE
+.vscode/
+.idea/
